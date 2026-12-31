@@ -56,11 +56,11 @@ const Home: NextPage = ({ images }: { images: ImageProps[] }) => {
             </p>
             <a
               className="pointer z-10 mt-6 rounded-lg border border-white bg-white px-3 py-2 text-sm font-semibold text-black transition hover:bg-white/10 hover:text-white md:mt-4"
-              href="https://motormaven.us"
+              href="https://motormaven-mt.vercel.app/"
               target="_blank"
               rel="noreferrer"
             >
-              Home
+              Journey back home
             </a>
           </div>
           {images.map(({ id, url, blurDataUrl }) => (
