@@ -41,3 +41,7 @@ next-env.d.ts
 
 # Non-essentials
 package-lock.json
+
+# Fuck AI
+AGENTS.md
+/.Agents
